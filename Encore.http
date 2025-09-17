@@ -1,0 +1,36 @@
+@Encore_HostAddress = http://localhost:5170
+
+GET {{Encore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{Encore_HostAddress}}/api/venue
+Accept: application/json
+
+###
+POST {{Encore_HostAddress}}/api/venue
+Content-Type: application/json
+{
+  "id": "-1",
+  "Name": "Red Rocks Amphitheatre",
+  "Address1": "18300 W Alameda Pkwy",
+  "City": "Morrison",
+  "StateProvince": "CO",
+  "Country": "United States",
+  "PostalCode": "80465",
+  "Capacity": 9525
+}
+
+###
+PUT {{Encore_HostAddress}}/api/venue/1
+Content-Type: application/json
+{
+  "id": "1",
+  "Name": "Updated Venue Name",
+  "Address1": "123 Updated St",
+  "City": "Updated City",
+  "StateProvince": "Updated State",
+  "Country": "Updated Country",
+  "PostalCode": "12345",
+  "Capacity": 10000
+}
